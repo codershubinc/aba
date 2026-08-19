@@ -1,0 +1,21 @@
+{
+  "name": "aba",
+  "displayName": "A Better AmOLED",
+  "description": "a better amoled theme , full dark amoled theme.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.125.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "A Better AMOLED",
+        "uiTheme": "vs-dark",
+        "path": "./themes/A Better AMOLED-color-theme.json"
+      }
+    ]
+  }
+}
